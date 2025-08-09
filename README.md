@@ -1,0 +1,2 @@
+https://www.kaggle.com/competitions/sheep-classification-challenge-2025
+
